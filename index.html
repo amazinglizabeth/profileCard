@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Wizards | Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <article data-testid="test-profile-card" class="profile-card">
+      <figure class="profile-avatar">
+        <img
+          src="https://i.pravatar.cc/200?img=32"
+          alt="Profile picture of Adenike Olanrewaju"
+          data-testid="test-user-avatar"
+        />
+      </figure>
+
+      <div class="profile-info">
+        <header>
+          <h2 data-testid="test-user-name">Adenike Olanrewaju</h2>
+        </header>
+
+        <p data-testid="test-user-bio">
+          A passionate frontend developer who loves crafting clean interfaces,
+          creating smooth experiences, and bringing ideas to life with code.
+        </p>
+
+        <p class="time">
+          <span class="label">Current time (ms):</span>
+          <span data-testid="test-user-time"></span>
+        </p>
+
+        <nav aria-label="User social links">
+          <ul data-testid="test-user-social-links" class="social-links">
+            <li>
+              <a
+                href="https://twitter.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg"
+                  alt="Twitter"
+                />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg"
+                  alt="GitHub"
+                />
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg"
+                  alt="LinkedIn"
+                />
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <section class="list-section">
+          <h3>Hobbies</h3>
+          <ul data-testid="test-user-hobbies">
+            <li>Designing</li>
+            <li>Reading</li>
+            <li>Traveling</li>
+          </ul>
+        </section>
+
+        <section class="list-section">
+          <h3>Dislikes</h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Bad communication</li>
+            <li>Messy code</li>
+            <li>Unclear UI</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+
+    <script src="script.js"></script>
+  </body>
+</html>
